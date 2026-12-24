@@ -56,7 +56,7 @@ def cta(c):
     one = len(COURSES) == 1
     sub = PAGE['subject'] if one else PAGE['subject'] + f' course {c["id"]} ({c["name"]})'
     label = PAGE.get('cta', 'Choose') if one else f'Choose {c["id"]}'
-    return f'<a class="choose" href="mailto:icchan417@gmail.com?subject={html.escape(sub)}">{html.escape(label)}</a>'
+    return f'<a class="choose" href="mailto:japantour@muse.ai?subject={html.escape(sub)}">{html.escape(label)}</a>'
 
 def plan(c):
     st = ''.join(f'<li><b>{t}</b><div><strong>{h}</strong><span>{d}</span></div></li>' for t, h, d in c['steps'])
